@@ -1,0 +1,32 @@
+{
+  "site": {
+    "name": "AI 시대, 일잘러로 살아남기",
+    "tagline": "AI가 너무 빨리 바뀌어 불안한 직장인에게, 마음을 먼저 다독이고 지식을 한 조각씩 건네는 블로그",
+    "naverBlog": "https://blog.naver.com/keyedu-1"
+  },
+  "categories": [
+    { "id": "my-story", "name": "My Story", "desc": "글쓰기 프롬프트로 쓴 내 이야기가 자동으로 올라오는 곳" },
+    { "id": "knowledge", "name": "지식 한 입", "desc": "꼭 알아야 할 것 하나만, 쉬운 말로" },
+    { "id": "mind", "name": "마음 쉼표", "desc": "지친 마음부터 잠시 내려놓는 이야기" }
+  ],
+  "posts": [
+    {
+      "id": "same-report-different-time",
+      "category": "knowledge",
+      "title": "같은 보고서, 다른 퇴근 시간",
+      "date": "",
+      "summary": "똑같은 보고서를 쓰는데 왜 퇴근 시간은 다를까요. 그 차이를 한 조각씩 살펴봐요.",
+      "naver": "https://blog.naver.com/keyedu-1",
+      "body": ""
+    },
+    {
+      "id": "overtime-again",
+      "category": "mind",
+      "title": "와, 오늘도 야근이네",
+      "date": "",
+      "summary": "불 꺼진 사무실에서 혼자 남은 날, 지친 마음부터 잠시 내려놓는 이야기예요.",
+      "naver": "https://blog.naver.com/keyedu-1",
+      "body": ""
+    }
+  ]
+}

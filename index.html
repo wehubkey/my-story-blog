@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 시대, 일잘러로 살아남기</title>
+<meta name="description" content="AI가 너무 빨리 바뀌어 불안한 직장인에게, 마음을 먼저 다독이고 지식을 한 조각씩 건네는 블로그">
+<link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --paper:#FAFAF7;--ink:#1A1A1A;--sub:#5A5A57;--line:#DCDCD6;--point:#1F2A44;--naver:#03A94D;
+  --serif:"MaruBuri","Maru Buri","Noto Serif KR",serif;
+  --sans:"Pretendard","Pretendard Variable","Noto Sans KR",-apple-system,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans);word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,20px)}
+header{border-bottom:1px solid var(--ink);background:var(--paper);position:sticky;top:0;z-index:5}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-block:16px}
+.logo{font:700 19px/1.3 var(--serif);text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;align-items:center;gap:4px 2px;margin:0;padding:0;list-style:none}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-size:15px;font-weight:500;text-decoration:none;color:var(--sub)}
+nav a:hover,nav a.on{color:var(--point)}
+nav a.on{text-decoration:underline;text-underline-offset:6px}
+nav .mystory{color:var(--point);font-weight:700}
+nav .naver{margin-left:10px;border:1px solid var(--naver);color:var(--naver);font-weight:700;min-height:40px;padding:0 14px;white-space:nowrap}
+nav .naver:hover{background:var(--naver);color:#fff}
+.hero{padding:clamp(64px,10vw,120px) 0 clamp(56px,9vw,100px);text-align:center;border-bottom:1px solid var(--line)}
+.hero h1{margin:0;font:500 clamp(30px,4.6vw,44px)/1.4 var(--serif)}
+.hero p{max-width:26em;margin:24px auto 0;color:var(--sub);line-height:1.95}
+.hero .go{display:inline-block;margin-top:28px;padding:10px 20px;border:1px solid var(--point);color:var(--point);text-decoration:none;font-weight:600}
+section{padding:clamp(44px,6vw,80px) 0;border-bottom:1px solid var(--line)}
+h2{margin:0 0 8px;font:700 clamp(24px,3.2vw,30px)/1.3 var(--serif)}
+.desc{margin:0 0 28px;color:var(--sub);font-size:15px}
+.badge{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--point);padding:2px 8px;margin-left:8px;vertical-align:middle}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 40px}
+.card{display:flex;flex-direction:column;padding:24px 0 0;border-top:1px solid var(--line);text-decoration:none}
+.cat{font-size:12.5px;color:var(--sub)}
+.cat.ms{color:var(--point);font-weight:700}
+.card h3{margin:12px 0;font:600 20px/1.55 var(--serif)}
+.card p{margin:0 0 20px;font-size:14.5px;line-height:1.9;color:var(--sub)}
+.more{margin-top:auto;font-size:13px;font-weight:600;color:var(--point)}
+.empty{padding:28px;border:1px dashed var(--line);color:var(--sub);text-align:center}
+article.post{max-width:680px;margin:0 auto;padding:56px 0 80px}
+article.post .meta{font-size:13px;color:var(--sub)}
+article.post h1{font:600 clamp(28px,4vw,38px)/1.45 var(--serif);margin:12px 0 8px}
+article.post .lead{color:var(--sub);margin:0 0 32px}
+.body h2{font:700 22px/1.5 var(--serif);margin:40px 0 12px}
+.body p{margin:0 0 18px;line-height:1.95}
+.body strong{color:var(--point)}
+.body blockquote{margin:20px 0;padding:14px 18px;border-left:3px solid var(--point);background:#F1F2EE}
+.body table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:15px}
+.body th,.body td{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+.body th{font-weight:700;border-top:1px solid var(--ink)}
+.body .photo{padding:14px;border:1px dashed var(--line);color:var(--sub);font-size:14px;text-align:center}
+.tags{margin-top:32px;color:var(--sub);font-size:14px}
+.naverbox{margin-top:36px;padding:18px 20px;border:1px solid var(--naver);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.naverbox a{color:var(--naver);font-weight:700;text-decoration:none}
+footer{padding:44px 0 60px;color:var(--sub);font-size:14px}
+footer a{color:var(--naver);font-weight:700;text-decoration:none}
+@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav{width:100%;margin-left:-12px}nav a{padding:0 9px;font-size:14.5px}nav .naver{margin-left:4px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="logo" href="#/" id="logo">AI 시대, 일잘러로 살아남기</a>
+    <nav aria-label="주 메뉴"><ul id="menu"></ul></nav>
+  </div>
+</header>
+<main id="app"></main>
+<footer><div class="wrap" id="foot"></div></footer>
+
+<script>
+/* 글은 posts.json 한 파일에 모여 있어요. 새 글은 posts 맨 앞에 추가하면 홈과 카테고리에 바로 보여요. */
+let DATA = null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function md(src){
+  const lines = String(src || '').replace(/\r/g,'').split('\n');
+  let out = [], i = 0;
+  const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+  while (i < lines.length){
+    const l = lines[i];
+    if (!l.trim()){ i++; continue; }
+    if (l.startsWith('## ')){ out.push('<h2>'+inline(l.slice(3))+'</h2>'); i++; continue; }
+    if (l.startsWith('> ')){ out.push('<blockquote>'+inline(l.slice(2))+'</blockquote>'); i++; continue; }
+    if (/^\[사진:/.test(l.trim())){ out.push('<div class="photo">'+esc(l.trim())+'</div>'); i++; continue; }
+    if (l.trim().startsWith('|')){
+      const rows = [];
+      while (i < lines.length && lines[i].trim().startsWith('|')){ rows.push(lines[i].trim()); i++; }
+      const cells = r => r.replace(/^\||\|$/g,'').split('|').map(c=>c.trim());
+      const body = rows.filter(r => !/^[\s|:-]+$/.test(r));
+      let h = '<table><thead><tr>'+cells(body[0]).map(c=>'<th>'+inline(c)+'</th>').join('')+'</tr></thead><tbody>';
+      body.slice(1).forEach(r => { h += '<tr>'+cells(r).map(c=>'<td>'+inline(c)+'</td>').join('')+'</tr>'; });
+      out.push(h+'</tbody></table>'); continue;
+    }
+    out.push('<p>'+inline(l)+'</p>'); i++;
+  }
+  return out.join('\n');
+}
+
+const catName = id => (DATA.categories.find(c => c.id === id) || {}).name || id;
+const link = p => p.body ? '#/post/'+encodeURIComponent(p.id) : (p.naver || DATA.site.naverBlog);
+
+function card(p){
+  const ext = !p.body;
+  return '<a class="card" href="'+esc(link(p))+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+
+    '<span class="cat'+(p.category==='my-story'?' ms':'')+'">'+esc(catName(p.category))+(p.date?' · '+esc(p.date):'')+'</span>'+
+    '<h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p>'+
+    '<span class="more">'+(ext?'네이버 블로그에서 읽기 ↗':'읽기 →')+'</span></a>';
+}
+
+function menu(active){
+  const items = [['#/','홈','home']].concat(DATA.categories.map(c => ['#/category/'+c.id, c.name, c.id]));
+  $('#menu').innerHTML = items.map(([h,t,id]) =>
+    '<li><a href="'+h+'" class="'+(id==='my-story'?'mystory ':'')+(active===id?'on':'')+'">'+esc(t)+'</a></li>').join('') +
+    '<li><a class="naver" href="'+esc(DATA.site.naverBlog)+'" target="_blank" rel="noopener">나의 네이버 블로그 ↗</a></li>';
+}
+
+function home(){
+  menu('home');
+  const ms = DATA.posts.filter(p => p.category === 'my-story');
+  $('#app').innerHTML =
+    '<div class="wrap"><div class="hero"><h1>AI 시대,<br>일잘러로 살아남기</h1><p>'+esc(DATA.site.tagline)+'</p>'+
+    '<a class="go" href="#/category/my-story">My Story 보기 →</a></div>'+
+    '<section><h2>My Story<span class="badge">자동 업로드</span></h2><p class="desc">'+esc(DATA.categories[0].desc)+'</p>'+
+    (ms.length ? '<div class="cards">'+ms.slice(0,3).map(card).join('')+'</div>' : '<div class="empty">아직 올라온 이야기가 없어요. 글쓰기 프롬프트로 첫 글을 올려 보세요.</div>')+
+    '</section><section><h2>최근 글</h2><p class="desc">모든 카테고리의 새 글</p><div class="cards">'+DATA.posts.slice(0,6).map(card).join('')+'</div></section></div>';
+}
+
+function category(id){
+  menu(id);
+  const c = DATA.categories.find(x => x.id === id);
+  const list = DATA.posts.filter(p => p.category === id);
+  $('#app').innerHTML = '<div class="wrap"><section><h2>'+esc(c ? c.name : id)+(id==='my-story'?'<span class="badge">자동 업로드</span>':'')+
+    '</h2><p class="desc">'+esc(c ? c.desc : '')+' · '+list.length+'편</p>'+
+    (list.length ? '<div class="cards">'+list.map(card).join('')+'</div>' : '<div class="empty">아직 글이 없어요.</div>')+'</section></div>';
+}
+
+function post(id){
+  const p = DATA.posts.find(x => x.id === id);
+  if (!p){ home(); return; }
+  menu(p.category);
+  $('#app').innerHTML = '<div class="wrap"><article class="post"><div class="meta">'+esc(catName(p.category))+(p.date?' · '+esc(p.date):'')+'</div>'+
+    '<h1>'+esc(p.title)+'</h1><p class="lead">'+esc(p.summary)+'</p><div class="body">'+md(p.body)+'</div>'+
+    (p.tags && p.tags.length ? '<div class="tags">'+p.tags.map(t=>'#'+esc(t)).join(' ')+'</div>' : '')+
+    '<div class="naverbox"><span>이 글은 네이버 블로그에도 함께 올려요.</span><a href="'+esc(p.naver || DATA.site.naverBlog)+'" target="_blank" rel="noopener">나의 네이버 블로그에서 보기 ↗</a></div>'+
+    '<p style="margin-top:28px"><a href="#/category/'+esc(p.category)+'">← '+esc(catName(p.category))+' 목록으로</a></p></article></div>';
+  window.scrollTo(0,0);
+}
+
+function route(){
+  const h = location.hash.replace(/^#\/?/,'');
+  const [a,b] = h.split('/');
+  if (a === 'category' && b) category(decodeURIComponent(b));
+  else if (a === 'post' && b) post(decodeURIComponent(b));
+  else home();
+  document.title = DATA.site.name;
+}
+
+async function start(){
+  try { DATA = window.__POSTS || await (await fetch('posts.json', {cache:'no-store'})).json(); }
+  catch(e){ $('#app').innerHTML = '<div class="wrap"><p class="empty">글 목록(posts.json)을 불러오지 못했어요.</p></div>'; return; }
+  $('#foot').innerHTML = '<p>'+esc(DATA.site.name)+' · 글은 네이버 블로그와 이 사이트에 함께 올려요.</p><a href="'+esc(DATA.site.naverBlog)+'" target="_blank" rel="noopener">나의 네이버 블로그 ↗</a>';
+  route();
+}
+window.addEventListener('hashchange', route);
+start();
+</script>
+</body>
+</html>
