@@ -10,6 +10,7 @@
 <style>
 :root{
   --paper:#FAFAF7;--ink:#1A1A1A;--sub:#5A5A57;--line:#DCDCD6;--point:#1F2A44;--naver:#03A94D;
+  --h2:#003960;--h3:#0078CB;--mark:#FFF8B2;--text:#333333;
   --serif:"MaruBuri","Maru Buri","Noto Serif KR",serif;
   --sans:"Pretendard","Pretendard Variable","Noto Sans KR",-apple-system,sans-serif;
 }
@@ -47,17 +48,21 @@ article.post{max-width:680px;margin:0 auto;padding:56px 0 80px}
 article.post .meta{font-size:13px;color:var(--sub)}
 article.post h1{font:600 clamp(28px,4vw,38px)/1.45 var(--serif);margin:12px 0 8px}
 article.post .lead{color:var(--sub);margin:0 0 32px}
-.body h2{font:700 22px/1.5 var(--serif);margin:40px 0 12px}
-.body p{margin:0 0 18px;line-height:1.95}
-.body strong{color:var(--point)}
-.body blockquote{margin:20px 0;padding:14px 18px;border-left:3px solid var(--point);background:#F1F2EE}
+/* 서식 규칙: 대주제 h1(글 제목) · 중주제 h2(남색) · 소주제 h3(하늘색) · 본문 · 강조(연노랑) · 프롬프트 상자 */
+.body h2{font:700 24px/1.45 var(--serif);color:var(--h2);margin:48px 0 14px;padding-left:12px;border-left:4px solid var(--h3)}
+.body h3{font:700 19px/1.5 var(--sans);color:var(--h3);margin:28px 0 8px}
+.body p{margin:0 0 18px;font-size:17px;line-height:1.8;color:var(--text)}
+.body strong{color:var(--ink);background:var(--mark);padding:1px 3px}
+.body blockquote{margin:22px 0;padding:16px 20px;border-left:4px solid var(--h3);background:#F1F4F8;font-size:16px;color:var(--text)}
+.body th{background:#EAF3FB}
 .body table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:15px}
 .body th,.body td{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
 .body th{font-weight:700;border-top:1px solid var(--ink)}
-.body figure{margin:24px 0}
-.body figure img,.card .thumb{width:100%;display:block;border:1px solid var(--line)}
+.body figure{margin:28px auto;max-width:520px}
+.body figure img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line);border-radius:6px}
+.card .thumb{width:100%;display:block;border:1px solid var(--line)}
 .body figcaption{font-size:13px;color:var(--sub);margin-top:8px;text-align:center}
-.card .thumb{aspect-ratio:16/10;object-fit:cover;margin-bottom:16px}
+.card .thumb{aspect-ratio:16/9;object-fit:cover;margin-bottom:16px}
 .meta-box{margin-top:28px;padding:16px 18px;background:#F1F2EE;font-size:14px;color:var(--sub)}
 .meta-box summary{cursor:pointer;font-weight:700;color:var(--point)}
 .meta-box ol{margin:10px 0 0;padding-left:20px}
@@ -95,6 +100,7 @@ function md(src){
   while (i < lines.length){
     const l = lines[i];
     if (!l.trim()){ i++; continue; }
+    if (l.startsWith('### ')){ out.push('<h3>'+inline(l.slice(4))+'</h3>'); i++; continue; }
     if (l.startsWith('## ')){ out.push('<h2>'+inline(l.slice(3))+'</h2>'); i++; continue; }
     if (l.startsWith('> ')){ out.push('<blockquote>'+inline(l.slice(2))+'</blockquote>'); i++; continue; }
     const im = l.trim().match(/^!\[(.*?)\]\((.*?)\)$/);
