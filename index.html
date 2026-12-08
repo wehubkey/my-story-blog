@@ -54,6 +54,14 @@ article.post .lead{color:var(--sub);margin:0 0 32px}
 .body table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:15px}
 .body th,.body td{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
 .body th{font-weight:700;border-top:1px solid var(--ink)}
+.body figure{margin:24px 0}
+.body figure img,.card .thumb{width:100%;display:block;border:1px solid var(--line)}
+.body figcaption{font-size:13px;color:var(--sub);margin-top:8px;text-align:center}
+.card .thumb{aspect-ratio:16/10;object-fit:cover;margin-bottom:16px}
+.meta-box{margin-top:28px;padding:16px 18px;background:#F1F2EE;font-size:14px;color:var(--sub)}
+.meta-box summary{cursor:pointer;font-weight:700;color:var(--point)}
+.meta-box ol{margin:10px 0 0;padding-left:20px}
+.meta-box li{margin-bottom:8px}
 .body .photo{padding:14px;border:1px dashed var(--line);color:var(--sub);font-size:14px;text-align:center}
 .tags{margin-top:32px;color:var(--sub);font-size:14px}
 .naverbox{margin-top:36px;padding:18px 20px;border:1px solid var(--naver);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
@@ -89,6 +97,8 @@ function md(src){
     if (!l.trim()){ i++; continue; }
     if (l.startsWith('## ')){ out.push('<h2>'+inline(l.slice(3))+'</h2>'); i++; continue; }
     if (l.startsWith('> ')){ out.push('<blockquote>'+inline(l.slice(2))+'</blockquote>'); i++; continue; }
+    const im = l.trim().match(/^!\[(.*?)\]\((.*?)\)$/);
+    if (im){ out.push('<figure><img src="'+esc(im[2])+'" alt="'+esc(im[1])+'" loading="lazy"><figcaption>'+esc(im[1])+'</figcaption></figure>'); i++; continue; }
     if (/^\[사진:/.test(l.trim())){ out.push('<div class="photo">'+esc(l.trim())+'</div>'); i++; continue; }
     if (l.trim().startsWith('|')){
       const rows = [];
@@ -110,6 +120,7 @@ const link = p => p.body ? '#/post/'+encodeURIComponent(p.id) : (p.naver || DATA
 function card(p){
   const ext = !p.body;
   return '<a class="card" href="'+esc(link(p))+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+
+    (p.cover ? '<img class="thumb" src="'+esc(p.cover)+'" alt="" loading="lazy">' : '')+
     '<span class="cat'+(p.category==='my-story'?' ms':'')+'">'+esc(catName(p.category))+(p.date?' · '+esc(p.date):'')+'</span>'+
     '<h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p>'+
     '<span class="more">'+(ext?'네이버 블로그에서 읽기 ↗':'읽기 →')+'</span></a>';
@@ -148,6 +159,7 @@ function post(id){
   menu(p.category);
   $('#app').innerHTML = '<div class="wrap"><article class="post"><div class="meta">'+esc(catName(p.category))+(p.date?' · '+esc(p.date):'')+'</div>'+
     '<h1>'+esc(p.title)+'</h1><p class="lead">'+esc(p.summary)+'</p><div class="body">'+md(p.body)+'</div>'+
+    (p.topic || (p.imagePrompts && p.imagePrompts.length) ? '<details class="meta-box"><summary>이 글은 이렇게 만들어졌어요 (글감 · 이미지 프롬프트)</summary>'+(p.topic?'<p><b>글감</b> '+esc(p.topic)+'</p>':'')+(p.imagePrompts&&p.imagePrompts.length?'<p><b>AI 이미지 프롬프트</b></p><ol>'+p.imagePrompts.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>':'')+'</details>' : '')+
     (p.tags && p.tags.length ? '<div class="tags">'+p.tags.map(t=>'#'+esc(t)).join(' ')+'</div>' : '')+
     '<div class="naverbox"><span>이 글은 네이버 블로그에도 함께 올려요.</span><a href="'+esc(p.naver || DATA.site.naverBlog)+'" target="_blank" rel="noopener">나의 네이버 블로그에서 보기 ↗</a></div>'+
     '<p style="margin-top:28px"><a href="#/category/'+esc(p.category)+'">← '+esc(catName(p.category))+' 목록으로</a></p></article></div>';
