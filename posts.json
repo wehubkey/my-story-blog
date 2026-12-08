@@ -23,6 +23,29 @@
   ],
   "posts": [
     {
+      "id": "ai-minutes-30min",
+      "category": "my-story",
+      "title": "[3. 세종실습] AI 회의록 정리, 야근 대신 30분이면 됐어요",
+      "date": "2026-12-09",
+      "summary": "밀린 주간 회의록 앞에서 막막했던 오후 4시. 회의 녹음 요약을 담당자별 할 일 표로 바꿔 30분 만에 끝낸 이야기.",
+      "cover": "ai-minutes-1.jpg",
+      "tags": [
+        "AI회의록",
+        "회의록정리",
+        "업무자동화",
+        "야근줄이기",
+        "생성형AI"
+      ],
+      "naver": "https://blog.naver.com/keyedu-1",
+      "topic": "지난주 화요일 오후 4시, 사무실 내 자리 / 주간 회의록 정리가 밀려 또 야근할 것 같았다 / 막막했다가 AI로 30분 만에 끝내고 안도 / 회의 녹음 요약 → 담당자별 할 일 표",
+      "imagePrompts": [
+        "An office worker seen from behind at a desk at 4 pm, late afternoon light through the window, a monitor showing an unfinished document, a small stack of papers and a wall clock pointing to four, a heavy but quiet mood, editorial flat illustration, minimal and calm, off-white paper background (#FAFAF7), deep navy (#1F2A44) and soft sky-blue accents, thin clean lines, generous white space. Wide horizontal 16:9 landscape composition, all key elements kept inside the central area. No text, no letters, no logos.",
+        "A voice recording waveform on the left flowing through a gentle arrow into a neat table grid on the right, each row with a small anonymous person icon and checkbox, symbolizing a meeting recording summary turning into a to-do table by owner, editorial flat illustration, minimal and calm, off-white paper background (#FAFAF7), deep navy (#1F2A44) and soft sky-blue accents, thin clean lines, generous white space. Wide horizontal 16:9 landscape composition, all key elements kept inside the central area. No text, no letters, no logos.",
+        "A tidy office desk after work is done, a closed laptop, a warm cup of tea with soft steam, a single checked list on paper, calm relieved atmosphere in the late afternoon, editorial flat illustration, minimal and calm, off-white paper background (#FAFAF7), deep navy (#1F2A44) and soft sky-blue accents, thin clean lines, generous white space. Wide horizontal 16:9 landscape composition, all key elements kept inside the central area. No text, no letters, no logos."
+      ],
+      "body": "## 오후 4시, 밀린 회의록 앞에서\n지난주 화요일 오후 4시, 사무실 내 자리에 앉아 있었어요. 화면에는 손도 못 댄 주간 회의록 파일이 열려 있었어요. 오늘도 야근이겠구나 싶어서 마음이 먼저 무거워졌어요.\n회의는 끝났는데 회의록은 시작도 못 한 상태였어요. 누가 무엇을 맡았는지 하나하나 골라낼 생각을 하니 막막했어요. 그날 처음으로 AI 회의록 정리를 제대로 해 보기로 했어요.\n![오후 4시, 모니터 앞에서 밀린 회의록을 바라보는 뒷모습](ai-minutes-1.jpg)\n## 예전의 나와 지금의 나\n결과부터 말하면, 30분 만에 끝났어요. 저도 모르게 안도의 숨이 나왔어요. 두 장면을 나란히 놓아 보면 이렇게 달라요.\n| 항목 | 예전의 나 | 지금의 나 |\n| --- | --- | --- |\n| 과정 | 녹음을 다시 들으며 직접 정리 | 녹음 요약을 AI에게 맡기고 표로 받기 |\n| 걸린 수고 | 퇴근 뒤까지 이어지기 일쑤 | 30분 |\n| 결과 | 줄글 회의록, 할 일은 다시 찾아 읽기 | 담당자별 할 일 표 |\n| 기분 | 막막함 | 안도 |\n예전 방식이 틀렸던 건 아니에요. 꼼꼼히 다시 듣는 시간 덕분에 놓치지 않은 것도 많았어요. 다만 그 수고를 매주 혼자 다 짊어질 필요는 없었어요.\n## 결과의 모양을 먼저 말해 주기\n### 기술: 표의 칸을 먼저 정해요\nAI에게 \"요약해 줘\"라고만 하면 줄글이 길게 나오기 쉬워요. 그걸 다시 읽고 고치느라 시간이 또 들어요. 처음부터 원하는 표의 칸을 정해 주면 고칠 일이 줄어요.\n예를 들어 담당자, 할 일, 기한처럼 칸 이름을 먼저 적어 주는 거예요. 그러면 회의 내용이 사람별로 나뉘어 나와요. 제가 그날 받은 것도 담당자별 할 일 표였어요.\n![회의 녹음 요약이 담당자별 할 일 표로 바뀌는 모습](ai-minutes-2.jpg)\n### 마음: 빈칸은 내가 채워요\nAI가 만든 표는 어디까지나 초안이에요. 회의에서 정하지 않은 내용을 그럴듯하게 채워 넣을 때도 있어요. 그래서 정해지지 않은 건 비워 두라고 미리 부탁해요.\n마지막 확인은 회의에 있었던 사람만 할 수 있어요. 표를 받으면 담당자 이름과 할 일이 맞는지 한 줄씩 짚어 봐요.\n**AI에게는 정리를 맡기고, 확인은 내가 하면 돼요.**\n## 오늘 해볼 한 가지\n이번 주 회의 녹음 요약이 있다면 아래 질문을 그대로 붙여 넣어 보세요. 다만 회의 내용은 회사 안의 정보예요. 회사에서 쓰도록 허용한 AI 도구인지 먼저 확인해 주세요.\n> 아래 회의 요약을 담당자별 할 일 표로 정리해 줘. 칸은 담당자, 할 일, 기한으로 해 줘. 회의에서 정해지지 않은 내용은 비워 두고, 확인이 필요한 부분은 표 아래에 따로 적어 줘.\n## 오늘의 한 문장\n그날 오후의 안도는 일을 덜 해서가 아니라, 혼자 다 하지 않아서 온 것이었어요. 밀린 일 앞에서 막막할 때, 정리는 나눠 맡겨도 괜찮아요.\n오늘의 질문 한 줄: 이번 주, 내가 매번 혼자 붙들고 있는 정리는 무엇인가요?\n![정리를 마치고 한숨 돌린 책상 위 풍경](ai-minutes-3.jpg)"
+    },
+    {
       "id": "ai-user-and-non-user",
       "category": "my-story",
       "title": "[3. 세종실습] AI를 활용하는 자, 활용하지 못하는 자",
