@@ -34,9 +34,31 @@
       "id": "growth",
       "name": "성장 노트",
       "desc": "AI 시대에 흔들리지 않는 마음과 습관"
+    },
+    {
+      "id": "webbook",
+      "name": "웹북",
+      "desc": "사이트에 쌓인 글을 한 권으로 엮은 책"
     }
   ],
   "posts": [
+    {
+      "id": "webbook-ai-work",
+      "category": "webbook",
+      "title": "[웹북] AI와 함께 일하는 법: 일잘러로 살아남기, 열 편의 기록",
+      "date": "2026-12-09",
+      "summary": "AI 첫걸음 · 업무 레시피 · 성장 노트에 올린 글 열 편을 한 권으로 엮었어요. 웹북 · PDF · EPUB으로 읽어요.",
+      "cover": "webbook/ai-work/images/cover.jpg",
+      "tags": [
+        "웹북",
+        "전자책",
+        "AI활용",
+        "직장인AI",
+        "일잘러"
+      ],
+      "naver": "https://blog.naver.com/keyedu-1",
+      "body": "## 이 책은\n\n이 사이트의 AI 첫걸음 · 업무 레시피 · 성장 노트 세 카테고리에 올린 글 열 편을 한 권으로 엮은 웹북이에요. 휴대폰에서도 차례를 눌러 장별로 읽을 수 있어요.\n\n[웹북 펼치기 ↗](webbook/ai-work/index.html) [인쇄용 보기 ↗](webbook/ai-work/print.html) [PDF 받기 ↗](webbook/ai-work/ai-work.pdf)\n\n## 차례\n\n| 부 | 장 |\n| --- | --- |\n| AI 첫걸음 | 1장 세 줄로 묻기 · 2장 세 가지만 확인 · 3장 붙여 넣기 전 3초 |\n| 업무 레시피 | 4장 보고서는 개요부터 · 5장 어려운 메일의 말투 · 6장 회의 메모를 표로 · 7장 엑셀은 말로 묻기 |\n| 성장 노트 | 8장 내 일을 세 칸으로 · 9장 하루 10분 습관 · 10장 글이 책이 되기까지 |\n\n## 만든 방법\n\n이 사이트의 글 목록(posts.json)에서 글 열 편을 웹북 키트로 가져와 들어가며 · 나가며를 붙였어요. 같은 원고로 웹북(HTML), 인쇄본(PDF), 전자책(EPUB)을 함께 만들었어요.\n\n**한 편씩 쓴 글도, 엮으면 한 권의 책이 돼요.**"
+    },
     {
       "id": "ai-first-three-lines",
       "category": "ai-first",
