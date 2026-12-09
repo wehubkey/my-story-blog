@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI와 함께 일하는 법 · 웹북</title>
+<meta name="description" content="웹사이트 &quot;AI 시대, 일잘러로 살아남기&quot;의 세 카테고리(AI 첫걸음 · 업무 레시피 · 성장 노트)에 올린 글 열 편을 한 권으로 엮었어요.">
+<meta property="og:type" content="book"><meta property="og:title" content="AI와 함께 일하는 법"><meta property="og:description" content="웹사이트 &quot;AI 시대, 일잘러로 살아남기&quot;의 세 카테고리(AI 첫걸음 · 업무 레시피 · 성장 노트)에 올린 글 열 편을 한 권으로 엮었어요.">
+<meta property="og:image" content="https://my-story-blog-phi.vercel.app/webbook/ai-work/images/cover.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://hangeul.pstatic.net/hangeul_static/css/maru-buri.css">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#faf9f6;font-family:'Pretendard','Malgun Gothic',sans-serif;color:#222}
+.top{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid #e7e7e7}
+.top .in{display:flex;align-items:center;gap:14px;padding:11px 20px;max-width:1160px;margin:0 auto}
+.top .bk{font-weight:800;color:#003960;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top button{border:1px solid #d5dbe3;background:#fff;border-radius:8px;padding:5px 10px;cursor:pointer;font:inherit;font-size:.85rem}
+.bar{height:3px;background:#0078CB;width:0}
+.shell{display:grid;grid-template-columns:270px minmax(0,1fr);max-width:1160px;margin:0 auto}
+.toc{position:sticky;top:52px;align-self:start;max-height:calc(100vh - 52px);overflow:auto;padding:26px 16px 40px;border-right:1px solid #ececec}
+.toc .h{font-size:.78rem;letter-spacing:.12em;color:#999;margin:0 10px 10px}
+.toc a{display:block;padding:8px 10px;border-radius:8px;color:#333;text-decoration:none;font-size:.92rem;line-height:1.4}
+.toc a .n{display:block;font-size:.72rem;color:#0078CB;font-weight:700}
+.toc a.on{background:#eaf2fa;color:#003960;font-weight:700}
+main{padding:36px 56px 140px;max-width:780px;font-size:var(--fs,1.05rem)}
+.cover{background:#003960;color:#fff;border-radius:18px;padding:64px 52px;margin-bottom:28px}
+.cover .k{letter-spacing:.2em;font-size:.8rem;opacity:.75;margin:0 0 18px}
+.cover h1{font-size:2.5rem;line-height:1.25;margin:0 0 14px;word-break:keep-all}
+.cover .s{font-size:1.15rem;opacity:.9;margin:0 0 28px}
+.cover .a{border-top:1px solid rgba(255,255,255,.35);padding-top:16px;margin:0;opacity:.9}
+.cover .d{margin:14px 0 0;opacity:.8;font-size:.95rem;line-height:1.7}
+.cover .go{display:inline-block;margin-top:26px;background:#fff;color:#003960;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.cv-img{width:100%;border-radius:12px;margin-bottom:26px}
+.list{background:#fff;border:1px solid #e8ebef;border-radius:14px;padding:20px 26px;margin-bottom:30px}
+.list h2{font-size:1.05rem;color:#003960;margin:0 0 8px}
+.list a{display:flex;gap:12px;padding:9px 0;border-bottom:1px dashed #e5e5e5;color:#222;text-decoration:none}
+.list a:last-child{border-bottom:0}.list .n{color:#0078CB;font-weight:700;min-width:58px}.list .m{margin-left:auto;color:#999;font-size:.85rem;white-space:nowrap}
+section.ch{background:#fff;border:1px solid #eceff3;border-radius:16px;padding:44px 48px 30px;margin-bottom:28px;scroll-margin-top:64px}
+.ch-n{color:#0078CB;font-weight:700;letter-spacing:.08em;font-size:.85rem;margin:0}
+.ch h2{font-size:1.85rem;color:#003960;margin:.25em 0 .2em;line-height:1.35;word-break:keep-all}
+.ch-sub{color:#555;margin:.2em 0 .6em}
+.meta{color:#999;font-size:.83rem;margin:0 0 2em;padding-bottom:1.2em;border-bottom:1px solid #eee}.meta a{color:#999}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:2.4em;padding-top:1.2em;border-top:1px solid #eee;font-size:.88rem}
+.pn a{color:#003960;text-decoration:none}
+#colophon{background:#fff;border:1px solid #eceff3;border-radius:16px;padding:36px 48px;font-size:.9rem;line-height:1.8;color:#555;scroll-margin-top:64px}
+#colophon .cp-t{font-size:1.2rem;color:#003960;font-weight:800;margin:0 0 6px}#colophon .cp-h{font-weight:700;color:#333;margin:1.2em 0 .3em}
+.cp-src{padding-left:1.1em;font-size:.82rem}.cp-src a{color:#0078CB;word-break:break-all}
+
+.prose{font-family:'MaruBuri','Noto Serif KR','Nanum Myeongjo',serif;line-height:1.95;color:#222;word-break:keep-all}
+.prose p{margin:0 0 1.05em}
+.prose h3{font-family:'Pretendard','Malgun Gothic',sans-serif;color:#003960;font-size:1.32em;line-height:1.4;margin:2.1em 0 .7em}
+.prose h4,.prose h5{font-family:'Pretendard','Malgun Gothic',sans-serif;color:#0078CB;font-size:1.1em;margin:1.6em 0 .5em}
+.prose figure{margin:1.6em 0;text-align:center}
+.prose img{max-width:100%;height:auto;border-radius:6px}
+.prose figcaption{font-family:'Pretendard','Malgun Gothic',sans-serif;font-size:.8em;color:#777;margin-top:.5em;line-height:1.5}
+.prose blockquote{margin:1.4em 0;padding:.9em 1.2em;border-left:4px solid #0078CB;background:#f2f6fa;border-radius:0 8px 8px 0}
+.prose blockquote p{margin:.25em 0}
+.prose .hl{background:#FFF8B2;padding:.55em .8em;border-radius:6px}
+.prose table{border-collapse:collapse;width:100%;font-family:'Pretendard','Malgun Gothic',sans-serif;font-size:.86em;margin:1.4em 0;line-height:1.55}
+.prose th{background:#003960;color:#fff;padding:.55em .6em;text-align:left}
+.prose td{border-bottom:1px solid #dde3ea;padding:.55em .6em;vertical-align:top}
+.prose ul,.prose ol{padding-left:1.3em}
+.prose hr{border:0;height:1.6em;margin:1.6em 0;text-align:center}
+.prose hr:after{content:'· · ·';color:#aaa;letter-spacing:.5em}
+.prose a{color:#0078CB;word-break:break-all}
+.prose .todo{color:#b4532a;font-family:'Pretendard','Malgun Gothic',sans-serif;font-size:.9em}
+@media (max-width:900px){.shell{grid-template-columns:1fr}.toc{display:none}.toc.open{display:block;position:fixed;inset:52px 0 0 0;background:#fff;z-index:8;max-height:none}main{padding:20px 14px 100px}section.ch{padding:30px 22px 22px}.cover{padding:44px 28px}.cover h1{font-size:1.9rem}#colophon{padding:28px 22px}}
+@media (min-width:901px){#tocBtn{display:none}}
+</style></head>
+<body>
+<header class="top"><div class="in"><span class="bk">AI와 함께 일하는 법</span><button id="tocBtn">차례</button><button id="fsDown" aria-label="글자 작게">가−</button><button id="fsUp" aria-label="글자 크게">가+</button></div><div class="bar" id="bar"></div></header>
+<div class="shell">
+<nav class="toc" id="toc"><p class="h">차례</p><a href="#cover" data-id="cover"><span class="n">표지</span>AI와 함께 일하는 법</a>
+<a href="#intro" data-id="intro"><span class="n">들어가며</span>들어가며</a>
+<a href="#ch1" data-id="ch1"><span class="n">제1장</span>세 줄로 묻기</a>
+<a href="#ch2" data-id="ch2"><span class="n">제2장</span>세 가지만 확인</a>
+<a href="#ch3" data-id="ch3"><span class="n">제3장</span>붙여 넣기 전 3초</a>
+<a href="#ch4" data-id="ch4"><span class="n">제4장</span>보고서는 개요부터</a>
+<a href="#ch5" data-id="ch5"><span class="n">제5장</span>어려운 메일의 말투</a>
+<a href="#ch6" data-id="ch6"><span class="n">제6장</span>회의 메모를 표로</a>
+<a href="#ch7" data-id="ch7"><span class="n">제7장</span>엑셀은 말로 묻기</a>
+<a href="#ch8" data-id="ch8"><span class="n">제8장</span>내 일을 세 칸으로</a>
+<a href="#ch9" data-id="ch9"><span class="n">제9장</span>하루 10분 습관</a>
+<a href="#ch10" data-id="ch10"><span class="n">제10장</span>글이 책이 되기까지</a>
+<a href="#outro" data-id="outro"><span class="n">나가며</span>나가며</a>
+<a href="#colophon" data-id="colophon"><span class="n">판권</span>이 책에 대하여</a></nav>
+<main>
+<section id="cover"><div class="cover"><img class="cv-img" src="images/cover.jpg" alt=""/><p class="k">WEB BOOK</p><h1>AI와 함께 일하는 법</h1><p class="s">일잘러로 살아남기, 열 편의 기록</p><p class="a">김은영 지음</p><p class="d">웹사이트 &quot;AI 시대, 일잘러로 살아남기&quot;의 세 카테고리(AI 첫걸음 · 업무 레시피 · 성장 노트)에 올린 글 열 편을 한 권으로 엮었어요.</p><a class="go" href="#intro">읽기 시작 →</a></div>
+<div class="list"><h2>차례</h2><a href="#intro"><span class="n">들어가며</span><span>들어가며</span><span class="m">1분</span></a><a href="#ch1"><span class="n">제1장</span><span>세 줄로 묻기</span><span class="m">1분</span></a><a href="#ch2"><span class="n">제2장</span><span>세 가지만 확인</span><span class="m">1분</span></a><a href="#ch3"><span class="n">제3장</span><span>붙여 넣기 전 3초</span><span class="m">1분</span></a><a href="#ch4"><span class="n">제4장</span><span>보고서는 개요부터</span><span class="m">1분</span></a><a href="#ch5"><span class="n">제5장</span><span>어려운 메일의 말투</span><span class="m">1분</span></a><a href="#ch6"><span class="n">제6장</span><span>회의 메모를 표로</span><span class="m">1분</span></a><a href="#ch7"><span class="n">제7장</span><span>엑셀은 말로 묻기</span><span class="m">1분</span></a><a href="#ch8"><span class="n">제8장</span><span>내 일을 세 칸으로</span><span class="m">1분</span></a><a href="#ch9"><span class="n">제9장</span><span>하루 10분 습관</span><span class="m">1분</span></a><a href="#ch10"><span class="n">제10장</span><span>글이 책이 되기까지</span><span class="m">1분</span></a><a href="#outro"><span class="n">나가며</span><span>나가며</span><span class="m">1분</span></a></div></section>
+<section class="ch" id="intro">
+<p class="ch-n">들어가며</p><h2>들어가며</h2>
+<p class="meta">읽는 시간 약 1분</p>
+<div class="prose"><p>AI 소식은 매일 쏟아지는데, 정작 내 책상 위의 일은 그대로일 때가 많아요. 무엇부터 해야 할지 몰라 창을 열었다 닫은 날도 있었을 거예요.</p>
+<p>이 책은 웹사이트 &quot;AI 시대, 일잘러로 살아남기&quot;에 올린 글 열 편을 엮은 거예요. 사이트의 세 카테고리를 그대로 세 부분으로 나눴어요.</p>
+<p>1~3장은 <strong>AI 첫걸음</strong>이에요. 세 줄로 묻는 법, 그럴듯한 답에서 확인할 세 가지, 붙여 넣기 전에 멈추는 습관을 담았어요. 4~7장은 <strong>업무 레시피</strong>예요. 보고서, 메일, 회의록, 엑셀에 바로 쓰는 방법이에요. 8~10장은 <strong>성장 노트</strong>예요. 불안한 날 내 일을 나눠 보는 법과 매일의 작은 습관, 그리고 글이 책이 되는 과정을 적었어요.</p>
+<p>장마다 끝에 &quot;오늘 해볼 한 가지&quot; 프롬프트가 있어요. 읽고 바로 한 번 따라 해 보세요.</p>
+<blockquote><p>오늘의 질문: 이 책을 덮을 때 내 손에 남기고 싶은 습관 하나는 무엇인가요?</p></blockquote></div>
+<nav class="pn"><span></span><a href="#ch1">세 줄로 묻기 →</a></nav>
+</section>
+<section class="ch" id="ch1">
+<p class="ch-n">제1장</p><h2>세 줄로 묻기</h2><p class="ch-sub">빈 입력창 앞에서 멈칫했다면, 역할 · 상황 · 결과물 세 줄로 시작해 보세요.</p>
+<p class="meta">읽는 시간 약 1분 · 2026-12-09 · <a href="https://my-story-blog-phi.vercel.app/#/post/ai-first-three-lines" target="_blank" rel="noopener">원문 보기 ↗</a></p>
+<div class="prose"><h3>빈 입력창 앞에서 멈칫했다면</h3>
+<p>AI 창을 열어 놓고 한참 커서만 바라본 적 있나요? 무엇을 어떻게 물어야 할지 몰라 &quot;보고서 써 줘&quot; 한 줄만 넣고, 너무 일반적인 답이 돌아와 창을 닫아 버리는 일. 처음엔 누구나 그래요.</p>
+<p>AI가 엉뚱한 답을 주는 건 대부분 내 상황을 모르기 때문이에요. 사람에게 일을 부탁할 때처럼 몇 가지만 알려 주면 답이 달라져요.</p>
+<h3>세 줄 공식: 역할 · 상황 · 결과물</h3>
+<table><thead><tr><th>줄</th><th>무엇을 적나</th><th>예시</th></tr></thead><tbody><tr><td>역할</td><td>AI가 누구인지</td><td>너는 공공기관 홍보 담당 선배야</td></tr><tr><td>상황</td><td>지금 내 사정</td><td>주민 안내문을 처음 써 봐</td></tr><tr><td>결과물</td><td>받고 싶은 모양</td><td>다섯 줄 안팎, 쉬운 말, 제목 후보 세 개</td></tr></tbody></table>
+<h4>한 줄 더하면 좋은 것</h4>
+<p>&quot;모르는 내용은 지어내지 말고 [확인 필요]라고 적어 줘.&quot; 이 한 줄을 붙이면 그럴듯하게 지어낸 문장을 훨씬 쉽게 골라낼 수 있어요.</p>
+<h3>오늘 해볼 한 가지</h3>
+<blockquote><p>너는 [역할]이야. 나는 지금 [상황]이야. [결과물 모양]으로 만들어 줘. 모르는 내용은 지어내지 말고 [확인 필요]라고 적어 줘.</p></blockquote>
+<h3>마무리</h3>
+<p><strong>AI에게 잘 묻는 법은 사람에게 잘 부탁하는 법과 같아요.</strong> 오늘은 자주 하는 일 하나를 골라 세 줄로 부탁해 보세요.</p>
+<p>오늘의 질문: 내가 AI에게 가장 먼저 맡겨 보고 싶은 일은 무엇인가요?</p></div>
+<nav class="pn"><a href="#intro">← 들어가며</a><a href="#ch2">세 가지만 확인 →</a></nav>
+</section>
+<section class="ch" id="ch2">
+<p class="ch-n">제2장</p><h2>세 가지만 확인</h2><p class="ch-sub">매끄러운 문장과 맞는 내용은 달라요. 숫자 · 이름과 날짜 · 출처만 먼저 확인해요.</p>
+<p class="meta">읽는 시간 약 1분 · 2026-12-09 · <a href="https://my-story-blog-phi.vercel.app/#/post/ai-check-three" target="_blank" rel="noopener">원문 보기 ↗</a></p>
+<div class="prose"><h3>매끄러운 문장이 주는 착각</h3>
+<p>AI의 답은 문장이 매끄러워서 믿음이 가요. 그런데 매끄러운 문장과 맞는 내용은 다른 이야기예요. AI는 그럴듯한 다음 말을 이어 쓰는 데 능숙할 뿐, 사실을 하나하나 확인하고 쓰지는 않아요.</p>
+<p>그래서 AI 결과물을 받으면 전체를 의심하기보다, 틀리기 쉬운 곳만 골라 확인하는 게 효율적이에요.</p>
+<h3>확인할 세 가지</h3>
+<table><thead><tr><th>확인할 것</th><th>왜</th><th>이렇게 해요</th></tr></thead><tbody><tr><td>숫자</td><td>비슷한 숫자를 만들어 내기 쉬워요</td><td>원래 자료와 한 줄씩 맞춰 봐요</td></tr><tr><td>이름 · 날짜</td><td>사람, 기관, 법령 이름이 바뀌어 나와요</td><td>공식 누리집에서 다시 찾아봐요</td></tr><tr><td>출처</td><td>없는 자료를 있는 것처럼 적기도 해요</td><td>링크를 직접 열어 봐요</td></tr></tbody></table>
+<h4>출처를 물어봐도 다시 확인</h4>
+<p>&quot;출처를 알려 줘&quot;라고 하면 AI가 주소를 적어 주기도 해요. 그 주소도 직접 열어서 내용이 맞는지 봐야 해요.</p>
+<h3>오늘 해볼 한 가지</h3>
+<blockquote><p>방금 쓴 답에서 숫자, 이름, 날짜, 출처가 들어간 문장만 골라 표로 정리해 줘. 문장마다 내가 어디서 확인하면 되는지 한 줄씩 적어 줘.</p></blockquote>
+<h3>마무리</h3>
+<p><strong>AI는 초안을 쓰고, 확인은 내가 해요.</strong> 이 순서만 지켜도 AI 결과물을 훨씬 편하게 쓸 수 있어요.</p>
+<p>오늘의 질문: 최근 AI 답에서 그대로 믿었다가 다시 들여다본 내용이 있었나요?</p></div>
+<nav class="pn"><a href="#ch1">← 세 줄로 묻기</a><a href="#ch3">붙여 넣기 전 3초 →</a></nav>
+</section>
+<section class="ch" id="ch3">
+<p class="ch-n">제3장</p><h2>붙여 넣기 전 3초</h2><p class="ch-sub">편리함 바로 뒤에 개인정보와 내부 자료가 있어요. 붙여 넣기 전 점검표 하나.</p>
+<p class="meta">읽는 시간 약 1분 · 2026-12-09 · <a href="https://my-story-blog-phi.vercel.app/#/post/ai-safety-pause" target="_blank" rel="noopener">원문 보기 ↗</a></p>
+<div class="prose"><h3>편리함 바로 뒤에 있는 것</h3>
+<p>회의 자료, 민원 내용, 고객 명단. 그대로 붙여 넣으면 AI가 금방 정리해 줘요. 편한 만큼 한 번 멈춰야 할 때가 있어요.</p>
+<p>내가 넣은 내용이 어디에 저장되고 어떻게 쓰이는지는 서비스와 설정마다 달라요. 그래서 넣기 전에 '이 내용이 밖에 나가도 괜찮은가'를 먼저 물어요.</p>
+<h3>붙여 넣기 전 점검표</h3>
+<table><thead><tr><th>넣기 전에 보이면</th><th>이렇게 바꿔요</th></tr></thead><tbody><tr><td>이름, 전화번호, 주소</td><td>A씨, B기관처럼 바꾸고 번호는 지워요</td></tr><tr><td>내부 문서 원문</td><td>필요한 부분만 내 말로 요약해요</td></tr><tr><td>아직 공개 안 된 계획</td><td>일반적인 상황으로 바꿔 물어요</td></tr></tbody></table>
+<h4>우리 조직 규칙이 먼저예요</h4>
+<p>기관과 회사마다 생성형 AI 사용 지침이 있을 수 있어요. 내 판단보다 우리 조직의 규칙을 먼저 확인해요.</p>
+<h3>오늘 해볼 한 가지</h3>
+<blockquote><p>이 업무를 AI에게 맡기고 싶어: [업무 한 줄]. 개인정보나 내부 자료를 넣지 않고 부탁하려면 어떻게 바꿔 말하면 좋을지 예시 문장 세 개를 보여 줘.</p></blockquote>
+<h3>마무리</h3>
+<p><strong>붙여 넣기 전 3초가 나와 조직을 지켜요.</strong> 습관이 되면 3초도 필요 없어져요.</p>
+<p>오늘의 질문: 내가 자주 붙여 넣는 자료 중 가려야 할 것은 무엇인가요?</p></div>
+<nav class="pn"><a href="#ch2">← 세 가지만 확인</a><a href="#ch4">보고서는 개요부터 →</a></nav>
+</section>
+<section class="ch" id="ch4">
+<p class="ch-n">제4장</p><h2>보고서는 개요부터</h2><p class="ch-sub">방향이 틀린 긴 글은 고치는 데 더 오래 걸려요. 개요 → 한 칸씩 → 다듬기 순서로.</p>
+<p class="meta">읽는 시간 약 1분 · 2026-12-09 · <a href="https://my-story-blog-phi.vercel.app/#/post/report-outline-first" target="_blank" rel="noopener">원문 보기 ↗</a></p>
+<div class="prose"><h3>한 번에 완성본을 부탁하면</h3>
+<p>&quot;OO 보고서 써 줘&quot;라고 하면 AI는 금세 긴 글을 내놓아요. 그런데 읽다 보면 고칠 곳이 너무 많아 처음부터 다시 쓰게 되기도 하죠. 방향이 틀린 긴 글은 고치는 데 시간이 더 들어요.</p>
+<h3>개요 → 한 칸씩 → 다듬기</h3>
+<table><thead><tr><th>단계</th><th>AI에게</th><th>내가</th></tr></thead><tbody><tr><td>1. 개요</td><td>목차 후보 제안</td><td>우리 상황에 맞게 고르기</td></tr><tr><td>2. 한 칸씩</td><td>목차 하나씩 초안</td><td>사실과 숫자 넣기</td></tr><tr><td>3. 다듬기</td><td>문장 줄이기, 표 만들기</td><td>결론과 최종 판단</td></tr></tbody></table>
+<h4>개요에서 방향을 정해요</h4>
+<p>개요는 몇 줄만 고치면 되지만, 완성본은 전체를 다시 읽어야 해요. 읽는 사람이 누구인지, 무엇을 결정해야 하는지를 개요 단계에서 AI에게 알려 주세요.</p>
+<h3>오늘 해볼 한 가지</h3>
+<blockquote><p>[보고서 주제] 보고서를 쓰려고 해. 읽는 사람은 [누구]야. 바로 본문을 쓰지 말고 목차 후보 두 가지를 보여 줘. 목차마다 넣을 내용을 한 줄씩 적어 줘.</p></blockquote>
+<h3>마무리</h3>
+<p><strong>완성본보다 개요를 먼저 받으면 고칠 일이 줄어요.</strong> 개요가 정해지면 한 칸씩 채우는 일은 훨씬 가벼워져요.</p>
+<p>오늘의 질문: 이번 주에 써야 할 보고서의 첫 목차는 무엇인가요?</p></div>
+<nav class="pn"><a href="#ch3">← 붙여 넣기 전 3초</a><a href="#ch5">어려운 메일의 말투 →</a></nav>
+</section>
+<section class="ch" id="ch5">
+<p class="ch-n">제5장</p><h2>어려운 메일의 말투</h2><p class="ch-sub">거절 · 연기 · 사과 메일. 할 말은 내가 정하고, 어떻게 말할지는 AI와 함께 골라요.</p>
+<p class="meta">읽는 시간 약 1분 · 2026-12-09 · <a href="https://my-story-blog-phi.vercel.app/#/post/email-tone" target="_blank" rel="noopener">원문 보기 ↗</a></p>
+<div class="prose"><h3>보내기 버튼 앞에서 망설일 때</h3>
+<p>거절해야 하는 부탁, 일정을 미뤄 달라는 요청, 실수를 알리는 메일. 할 말은 정해져 있는데 첫 문장을 몇 번이나 지웠다 썼다 하게 돼요.</p>
+<p>이럴 때 AI는 할 말을 대신 정하는 게 아니라, 내가 정한 말을 부드럽게 다듬어 주는 역할이 잘 맞아요.</p>
+<h3>내용은 내가, 말투는 AI가</h3>
+<table><thead><tr><th>내가 정할 것</th><th>AI에게 맡길 것</th></tr></thead><tbody><tr><td>거절인지, 조건부 수락인지</td><td>정중한 첫 문장</td></tr><tr><td>대안 날짜와 조건</td><td>문장 순서와 길이</td></tr><tr><td>꼭 남길 사실</td><td>상대에 맞는 높임 표현</td></tr></tbody></table>
+<h4>세 가지 버전으로 받아 보기</h4>
+<p>같은 내용을 정중한 버전, 간결한 버전, 따뜻한 버전으로 받아 보면 고르기 쉬워요. 마음에 드는 문장만 골라 섞어도 돼요.</p>
+<h3>오늘 해볼 한 가지</h3>
+<blockquote><p>아래 핵심 내용으로 [받는 사람]에게 보낼 메일을 써 줘. 정중한 버전, 간결한 버전, 따뜻한 버전 세 가지로 보여 줘. 내가 적지 않은 약속이나 날짜는 넣지 마. 핵심 내용: [두세 줄]</p></blockquote>
+<h3>마무리</h3>
+<p><strong>무엇을 말할지는 내가 정하고, 어떻게 말할지는 AI와 함께 골라요.</strong> 보내기 전 마지막 확인은 꼭 내 눈으로 해요.</p>
+<p>오늘의 질문: 요즘 가장 쓰기 어려웠던 메일은 어떤 메일이었나요?</p></div>
+<nav class="pn"><a href="#ch4">← 보고서는 개요부터</a><a href="#ch6">회의 메모를 표로 →</a></nav>
+</section>
+<section class="ch" id="ch6">
+<p class="ch-n">제6장</p><h2>회의 메모를 표로</h2><p class="ch-sub">회의록의 목적은 기록이 아니라 다음 행동이에요. 메모를 표 하나로 정리하는 법.</p>
+<p class="meta">읽는 시간 약 1분 · 2026-12-09 · <a href="https://my-story-blog-phi.vercel.app/#/post/meeting-notes" target="_blank" rel="noopener">원문 보기 ↗</a></p>
+<div class="prose"><h3>회의는 끝났는데 정리가 남았어요</h3>
+<p>회의 중에 급하게 적은 메모는 나중에 보면 무슨 뜻인지 헷갈려요. 회의록을 쓰는 데 회의만큼 시간이 들기도 하죠.</p>
+<p>메모를 문장으로 다시 쓰기보다, 다음에 할 행동이 보이는 표로 바꾸면 훨씬 빨라요.</p>
+<h3>메모를 표 하나로</h3>
+<table><thead><tr><th>칸</th><th>담을 내용</th></tr></thead><tbody><tr><td>결정한 것</td><td>회의에서 정해진 사항</td></tr><tr><td>할 일</td><td>누가, 무엇을, 언제까지</td></tr><tr><td>다음에 볼 것</td><td>결론이 나지 않은 질문</td></tr></tbody></table>
+<h4>빈칸은 비워 두게 해요</h4>
+<p>메모에 담당자나 기한이 없으면 AI가 채워 넣지 않도록 &quot;모르면 비워 둬&quot;라고 꼭 적어요. 빈칸은 참석자에게 다시 물어보면 돼요. 이름 같은 개인정보는 붙여 넣기 전에 A, B로 바꿔 두세요.</p>
+<h3>오늘 해볼 한 가지</h3>
+<blockquote><p>아래 회의 메모를 결정한 것, 할 일(담당 · 기한), 다음에 볼 것 세 칸 표로 정리해 줘. 메모에 없는 담당자나 날짜는 지어내지 말고 빈칸으로 둬. 메모: [붙여 넣기]</p></blockquote>
+<h3>마무리</h3>
+<p><strong>회의록의 목적은 기록이 아니라 다음 행동이에요.</strong> 표의 할 일 칸이 채워지면 회의가 끝난 거예요.</p>
+<p>오늘의 질문: 지난 회의에서 아직 담당자가 정해지지 않은 일은 무엇인가요?</p></div>
+<nav class="pn"><a href="#ch5">← 어려운 메일의 말투</a><a href="#ch7">엑셀은 말로 묻기 →</a></nav>
+</section>
+<section class="ch" id="ch7">
+<p class="ch-n">제7장</p><h2>엑셀은 말로 묻기</h2><p class="ch-sub">함수 이름이 떠오르지 않아도 괜찮아요. 하고 싶은 일과 표 모양만 알려 주면 돼요.</p>
+<p class="meta">읽는 시간 약 1분 · 2026-12-09 · <a href="https://my-story-blog-phi.vercel.app/#/post/excel-ask-in-words" target="_blank" rel="noopener">원문 보기 ↗</a></p>
+<div class="prose"><h3>함수 이름이 생각나지 않을 때</h3>
+<p>합계, 조건, 찾기. 하고 싶은 일은 분명한데 함수 이름과 순서가 떠오르지 않아 검색만 한참 하게 되죠.</p>
+<p>AI에게는 함수 이름이 아니라 '하고 싶은 일'을 말하면 돼요.</p>
+<h3>이렇게 바꿔 말해요</h3>
+<table><thead><tr><th>예전 질문</th><th>바꾼 질문</th></tr></thead><tbody><tr><td>VLOOKUP 쓰는 법</td><td>B열 이름으로 다른 시트에서 부서를 찾아 C열에 넣고 싶어</td></tr><tr><td>SUMIF 알려 줘</td><td>부서가 '총무'인 행의 금액만 더하고 싶어</td></tr><tr><td>날짜 함수</td><td>신청일부터 오늘까지 며칠 지났는지 알고 싶어</td></tr></tbody></table>
+<h4>표의 모양을 함께 알려 줘요</h4>
+<p>열 이름과 첫 줄 예시를 함께 주면 바로 쓸 수 있는 수식이 나와요. 예시는 실제 개인정보 대신 가짜 데이터로 만들어요.</p>
+<h3>오늘 해볼 한 가지</h3>
+<blockquote><p>엑셀에서 [하고 싶은 일]을 하고 싶어. 열 구성은 [A열: ..., B열: ...]이야. 쓸 수식과 넣을 칸을 알려 주고, 수식이 하는 일을 한 줄로 설명해 줘.</p></blockquote>
+<h3>마무리</h3>
+<p><strong>함수를 외우지 않아도, 하고 싶은 일을 정확히 말하면 돼요.</strong> 받은 수식은 몇 줄에 먼저 넣어 보고 결과를 확인해요.</p>
+<p>오늘의 질문: 매주 반복하는 엑셀 작업 중 하나를 고른다면 무엇인가요?</p></div>
+<nav class="pn"><a href="#ch6">← 회의 메모를 표로</a><a href="#ch8">내 일을 세 칸으로 →</a></nav>
+</section>
+<section class="ch" id="ch8">
+<p class="ch-n">제8장</p><h2>내 일을 세 칸으로</h2><p class="ch-sub">불안은 막연할 때 커져요. 맡길 일 · 함께할 일 · 내가 할 일로 나눠 보면 작아져요.</p>
+<p class="meta">읽는 시간 약 1분 · 2026-12-09 · <a href="https://my-story-blog-phi.vercel.app/#/post/anxious-day-three-boxes" target="_blank" rel="noopener">원문 보기 ↗</a></p>
+<div class="prose"><h3>새 소식이 나올 때마다 드는 마음</h3>
+<p>새 AI 소식이 나올 때마다 '내 일은 괜찮을까' 하는 마음이 들어요. 그 마음은 이상한 게 아니에요.</p>
+<p>불안은 막연할 때 더 커져요. 내 일을 조금 쪼개 보면 막연함이 줄어들어요.</p>
+<h3>세 칸 나누기</h3>
+<table><thead><tr><th>칸</th><th>어떤 일</th><th>예</th></tr></thead><tbody><tr><td>AI에게 맡길 일</td><td>반복되고 틀이 정해진 일</td><td>초안, 요약, 표 정리</td></tr><tr><td>함께할 일</td><td>AI가 돕고 내가 판단하는 일</td><td>보고서, 안내문</td></tr><tr><td>내가 할 일</td><td>관계와 책임이 필요한 일</td><td>설득, 결정, 현장 대응</td></tr></tbody></table>
+<h4>세 번째 칸이 내 자리예요</h4>
+<p>세 번째 칸은 사람에게 남는 일이에요. 첫 번째 칸을 AI에게 넘길수록, 세 번째 칸에 쓸 시간이 늘어나요.</p>
+<h3>오늘 해볼 한 가지</h3>
+<blockquote><p>내 업무 목록을 줄게. 각 일을 'AI에게 맡길 일, 함께할 일, 내가 할 일' 세 칸으로 나눠 표로 보여 주고, 이유를 한 줄씩 적어 줘. 업무 목록: [다섯 개 안팎]</p></blockquote>
+<h3>마무리</h3>
+<p><strong>불안은 막연할 때 커지고, 나눠 보면 작아져요.</strong> 표를 한 번 만들어 두면 다음 소식이 나와도 덜 흔들려요.</p>
+<p>오늘의 질문: 내 세 번째 칸에는 어떤 일이 들어 있나요?</p></div>
+<nav class="pn"><a href="#ch7">← 엑셀은 말로 묻기</a><a href="#ch9">하루 10분 습관 →</a></nav>
+</section>
+<section class="ch" id="ch9">
+<p class="ch-n">제9장</p><h2>하루 10분 습관</h2><p class="ch-sub">거창한 공부 대신, 매일 하는 일에 AI를 조금씩 끼워 넣는 루틴 세 가지.</p>
+<p class="meta">읽는 시간 약 1분 · 2026-12-09 · <a href="https://my-story-blog-phi.vercel.app/#/post/ten-minute-routine" target="_blank" rel="noopener">원문 보기 ↗</a></p>
+<div class="prose"><h3>배우려고 마음먹으면 더 멀어져요</h3>
+<p>AI를 제대로 배워야지 마음먹으면 오히려 시작이 늦어져요. 강의를 찾고, 책을 사고, 시간을 내려다 보면 한 주가 지나가요.</p>
+<p>거창한 공부 대신 매일 하는 일에 AI를 조금씩 끼워 넣는 편이 오래가요.</p>
+<h3>하루 10분 루틴 예시</h3>
+<table><thead><tr><th>때</th><th>해 볼 일</th></tr></thead><tbody><tr><td>출근 직후</td><td>오늘 할 일 목록을 주고 순서를 정해 달라기</td></tr><tr><td>점심 뒤</td><td>오전에 쓴 글 하나를 다듬어 달라기</td></tr><tr><td>퇴근 전</td><td>오늘 한 일을 세 줄로 정리해 달라기</td></tr></tbody></table>
+<h4>기록이 남으면 실력이 보여요</h4>
+<p>퇴근 전 세 줄 정리를 모아 두면 한 주, 한 달의 일이 보여요. 이 기록은 나중에 글감이 되고, 글이 모이면 책이 되기도 해요.</p>
+<h3>오늘 해볼 한 가지</h3>
+<blockquote><p>오늘 내가 한 일을 적을게. 세 줄로 정리하고, 내일 이어서 할 일 하나를 제안해 줘. 오늘 한 일: [자유롭게]</p></blockquote>
+<h3>마무리</h3>
+<p><strong>잘 배우는 것보다 매일 조금 쓰는 게 먼저예요.</strong> 세 가지 중 하나만 골라 내일부터 해 보세요.</p>
+<p>오늘의 질문: 내일 출근해서 AI에게 가장 먼저 부탁할 일은 무엇인가요?</p></div>
+<nav class="pn"><a href="#ch8">← 내 일을 세 칸으로</a><a href="#ch10">글이 책이 되기까지 →</a></nav>
+</section>
+<section class="ch" id="ch10">
+<p class="ch-n">제10장</p><h2>글이 책이 되기까지</h2><p class="ch-sub">최신순으로 밀려나는 블로그 글, 웹북으로 엮으면 처음부터 읽히는 책이 돼요.</p>
+<p class="meta">읽는 시간 약 1분 · 2026-12-09 · <a href="https://my-story-blog-phi.vercel.app/#/post/records-become-a-book" target="_blank" rel="noopener">원문 보기 ↗</a></p>
+<div class="prose"><h3>쌓이기만 하는 글</h3>
+<p>블로그와 웹사이트에 글을 올리다 보면 어느새 여러 편이 쌓여요. 그런데 글은 최신순으로 밀려 내려가고, 예전 글은 다시 읽히기 어려워요.</p>
+<h3>웹북으로 엮으면 달라지는 것</h3>
+<table><thead><tr><th>흩어진 글</th><th>엮은 웹북</th></tr></thead><tbody><tr><td>최신순으로 밀려나요</td><td>차례대로 처음부터 읽혀요</td></tr><tr><td>글마다 따로 읽혀요</td><td>들어가며 · 나가며로 이어져요</td></tr><tr><td>화면에서만 봐요</td><td>PDF로 저장해 전자책으로도 내요</td></tr></tbody></table>
+<h4>엮는 순서</h4>
+<p>글 고르기, 장 순서 정하기, 들어가며 · 나가며 쓰기, 웹북 만들기, PDF 저장. AI는 가져오기와 정리를 돕고, 어떤 글을 넣을지는 내가 정해요.</p>
+<h3>오늘 해볼 한 가지</h3>
+<blockquote><p>내 사이트 글 목록을 줄게. 한 권의 책으로 엮는다면 세 부분으로 나눠 차례를 제안해 줘. 글 내용은 바꾸지 마. 글 목록: [제목들]</p></blockquote>
+<h3>마무리</h3>
+<p><strong>한 편씩 쓴 글도, 엮으면 한 권의 책이 돼요.</strong> 이 사이트의 글 열 편도 그렇게 웹북이 됐어요.</p>
+<p>오늘의 질문: 내 글 중 첫 장에 넣고 싶은 글은 무엇인가요?</p></div>
+<nav class="pn"><a href="#ch9">← 하루 10분 습관</a><a href="#outro">나가며 →</a></nav>
+</section>
+<section class="ch" id="outro">
+<p class="ch-n">나가며</p><h2>나가며</h2>
+<p class="meta">읽는 시간 약 1분</p>
+<div class="prose"><p>열 편의 글은 따로 쓴 글이지만, 하나의 순서로 놓고 보니 한 사람의 길이 보여요. 세 줄로 묻기에서 시작해 내 일을 세 칸으로 나누고, 매일의 기록이 책이 되는 길이에요.</p>
+<p>AI는 초안을 쓰고 정리를 도와요. 무엇을 묻고, 무엇을 확인하고, 무엇을 남길지는 여전히 내가 정해요.</p>
+<p class="hl"><strong>한 편씩 쓴 글도, 엮으면 한 권의 책이 돼요.</strong></p>
+<blockquote><p>오늘의 질문: 내가 다음에 엮고 싶은 열 편은 어떤 이야기인가요?</p></blockquote></div>
+<nav class="pn"><a href="#ch10">← 글이 책이 되기까지</a><a href="#colophon">판권 →</a></nav>
+</section>
+<section id="colophon"><p class="cp-t">AI와 함께 일하는 법</p><p>일잘러로 살아남기, 열 편의 기록</p>
+<p>지은이 김은영<br/>펴낸 날 2026-12-09</p>
+<p>웹사이트 &quot;AI 시대, 일잘러로 살아남기&quot;의 세 카테고리(AI 첫걸음 · 업무 레시피 · 성장 노트)에 올린 글 열 편을 한 권으로 엮었어요.</p>
+<p>이 책은 블로그와 웹사이트에 올린 글을 엮었어요. 글과 사진의 권리는 지은이에게 있어요.</p>
+<p class="cp-h">원문</p><ul class="cp-src"><li>제1장 세 줄로 묻기 · <a href="https://my-story-blog-phi.vercel.app/#/post/ai-first-three-lines">https://my-story-blog-phi.vercel.app/#/post/ai-first-three-lines</a> (2026-12-09)</li><li>제2장 세 가지만 확인 · <a href="https://my-story-blog-phi.vercel.app/#/post/ai-check-three">https://my-story-blog-phi.vercel.app/#/post/ai-check-three</a> (2026-12-09)</li><li>제3장 붙여 넣기 전 3초 · <a href="https://my-story-blog-phi.vercel.app/#/post/ai-safety-pause">https://my-story-blog-phi.vercel.app/#/post/ai-safety-pause</a> (2026-12-09)</li><li>제4장 보고서는 개요부터 · <a href="https://my-story-blog-phi.vercel.app/#/post/report-outline-first">https://my-story-blog-phi.vercel.app/#/post/report-outline-first</a> (2026-12-09)</li><li>제5장 어려운 메일의 말투 · <a href="https://my-story-blog-phi.vercel.app/#/post/email-tone">https://my-story-blog-phi.vercel.app/#/post/email-tone</a> (2026-12-09)</li><li>제6장 회의 메모를 표로 · <a href="https://my-story-blog-phi.vercel.app/#/post/meeting-notes">https://my-story-blog-phi.vercel.app/#/post/meeting-notes</a> (2026-12-09)</li><li>제7장 엑셀은 말로 묻기 · <a href="https://my-story-blog-phi.vercel.app/#/post/excel-ask-in-words">https://my-story-blog-phi.vercel.app/#/post/excel-ask-in-words</a> (2026-12-09)</li><li>제8장 내 일을 세 칸으로 · <a href="https://my-story-blog-phi.vercel.app/#/post/anxious-day-three-boxes">https://my-story-blog-phi.vercel.app/#/post/anxious-day-three-boxes</a> (2026-12-09)</li><li>제9장 하루 10분 습관 · <a href="https://my-story-blog-phi.vercel.app/#/post/ten-minute-routine">https://my-story-blog-phi.vercel.app/#/post/ten-minute-routine</a> (2026-12-09)</li><li>제10장 글이 책이 되기까지 · <a href="https://my-story-blog-phi.vercel.app/#/post/records-become-a-book">https://my-story-blog-phi.vercel.app/#/post/records-become-a-book</a> (2026-12-09)</li></ul></section>
+</main></div>
+<script>
+(function(){var bar=document.getElementById('bar'),toc=document.getElementById('toc'),links=[].slice.call(toc.querySelectorAll('a'));
+addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.dataset.id===e.target.id)});}});},{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('#cover,section.ch,#colophon').forEach(function(s){io.observe(s)});
+var fs=parseFloat(localStorage.getItem('wb-fs')||'1.05');function setFs(v){fs=Math.min(1.4,Math.max(.9,v));document.querySelector('main').style.setProperty('--fs',fs+'rem');localStorage.setItem('wb-fs',fs);}setFs(fs);
+document.getElementById('fsUp').onclick=function(){setFs(fs+.05)};document.getElementById('fsDown').onclick=function(){setFs(fs-.05)};
+document.getElementById('tocBtn').onclick=function(){toc.classList.toggle('open')};links.forEach(function(a){a.onclick=function(){toc.classList.remove('open')}});})();
+</script>
+</body></html>
