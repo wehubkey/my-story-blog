@@ -67,6 +67,8 @@ article.post .lead{color:var(--sub);margin:0 0 32px}
 .meta-box summary{cursor:pointer;font-weight:700;color:var(--point)}
 .meta-box ol{margin:10px 0 0;padding-left:20px}
 .meta-box li{margin-bottom:8px}
+.body a.lk{display:inline-block;margin:4px 6px 4px 0;padding:9px 16px;border:1px solid var(--point);color:var(--point);font-weight:700;text-decoration:none}
+.body a.lk:hover{background:var(--point);color:#fff}
 .body .photo{padding:14px;border:1px dashed var(--line);color:var(--sub);font-size:14px;text-align:center}
 .tags{margin-top:32px;color:var(--sub);font-size:14px}
 .naverbox{margin-top:36px;padding:18px 20px;border:1px solid var(--naver);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
@@ -96,7 +98,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 function md(src){
   const lines = String(src || '').replace(/\r/g,'').split('\n');
   let out = [], i = 0;
-  const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+  const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,'<a class="lk" href="$2" target="_blank" rel="noopener">$1</a>');
   while (i < lines.length){
     const l = lines[i];
     if (!l.trim()){ i++; continue; }
